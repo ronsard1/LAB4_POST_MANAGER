@@ -1,0 +1,1 @@
+ C:\\Users\\Ronsard\\Desktop\\posts_manager_app\\.dart_tool\\flutter_build\\6d4d1c647e42f6074285840e3a342ffe\\native_assets.json: 
